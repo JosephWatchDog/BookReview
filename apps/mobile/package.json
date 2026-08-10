@@ -1,0 +1,11 @@
+{
+  "name": "book-review-mobile",
+  "private": true,
+  "scripts": { "start": "expo start", "android": "expo start --android", "ios": "expo start --ios" },
+  "dependencies": {
+    "expo": "latest",
+    "react": "latest",
+    "react-native": "latest",
+    "@expo/vector-icons": "latest"
+  }
+}
